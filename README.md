@@ -1,28 +1,24 @@
-# Java Functional Programming Homework
+# Maven Password Generator
 
-## Description
-This project demonstrates basic concepts of functional programming in Java:
-- Functional interfaces
-- Anonymous classes
-- Lambda expressions
-- Method references
-- Built-in functional interfaces (Function, Supplier)
+This project demonstrates how to create a custom Java library with Maven, install it into the local Maven repository, and use it in another Maven project.
 
-## Features
-- Math operation using an anonymous class
-- String manipulation using lambda expressions
-- Counting uppercase letters using method reference
-- Random number generation using Supplier
+## Structure
 
-## Run
-2. Run `Main.java`
+- `Password_Generator` — library project with the `PasswordGenerator` class
+- `Password_App` — application project that uses the library to generate a password
 
-## Example Output
-Addition result: 8  
-Uppercase: HELLO WORLD  
-Uppercase count: 5  
-Random number: 26
+## Technologies
 
-### Author
+- Java
+- Maven
 
-Morphes
+## How to run
+
+### Install the library
+
+
+- `cd Password_Generator`
+- `mvn clean install`
+ 
+## Author 
+Morphes 
