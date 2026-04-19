@@ -14,9 +14,10 @@ This project demonstrates how to create a custom Java library with Maven, instal
 
 ## How to run
 
-## Install the library
+### Install the library
 
-cd password-generator
+```bash
+cd Password_Generator
 mvn clean install
 
 ## Author
