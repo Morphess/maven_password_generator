@@ -4,8 +4,8 @@ This project demonstrates how to create a custom Java library with Maven, instal
 
 ## Structure
 
-- `password-generator` — library project with the `PasswordGenerator` class
-- `password-app` — application project that uses the library to generate a password
+- `Password_Generator` — library project with the `PasswordGenerator` class
+- `Password_App` — application project that uses the library to generate a password
 
 ## Technologies
 
